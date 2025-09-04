@@ -395,7 +395,7 @@
             document.getElementById('weatherContent').style.display = 'none';
 
             try {
-                const url = `https://api.openweathermap.org/data/3.0/onecall?lat=${PLACILLA_LAT}&lon=${PLACILLA_LON}&exclude=minutely,hourly,alerts&appid=${apiKey}&units=metric&lang=es`;
+                const url = `https://api.openweathermap.org/data/2.5/onecall?lat=${PLACILLA_LAT}&lon=${PLACILLA_LON}&exclude=minutely,hourly,alerts&appid=${apiKey}&units=metric&lang=es`;
                 
                 const response = await fetch(url);
                 
@@ -444,8 +444,3 @@
     </script>
 </body>
 </html>
-
-
-
-  git config --global user.email "raulaxxo@gmai.com"
-  git config --global user.name "raulaxxo"
