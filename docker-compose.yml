@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  placillaweather:
+    build: .
+    ports:
+      - "8888:80"
+    container_name: placillaweather
+    restart: unless-stopped
